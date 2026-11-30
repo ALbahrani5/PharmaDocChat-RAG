@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pt
+aclImdb/
+aclImdb_v1.tar.gz
+eval_results/
+*.zip

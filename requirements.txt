@@ -1,0 +1,11 @@
+gradio
+pymupdf
+pytesseract
+pillow
+sentence-transformers
+transformers
+accelerate
+faiss-cpu
+openai
+numpy
+pandas
